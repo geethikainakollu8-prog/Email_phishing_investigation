@@ -1,0 +1,7 @@
+PHISHING INVESTIGATION REPORT
+
+Status : Phishing Email
+Risk Score : 80%
+
+Keywords Found : ['verify', 'password', 'click here', 'login', 'suspended']
+Suspicious URLs : ['http://amaz0n-login-security.xyz']

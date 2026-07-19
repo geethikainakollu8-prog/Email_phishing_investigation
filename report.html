@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Investigation Report</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="report">
+
+    <h1>🛡 Investigation Report</h1>
+
+    <h2>
+        Status:
+        <span class="{{ 'danger' if result.status == 'Phishing Email' else 'safe' }}">
+            {{ result.status }}
+        </span>
+    </h2>
+
+    <h2>
+        Risk Score:
+        <span class="risk">{{ result.risk_score }}%</span>
+    </h2>
+
+    <h3>⚠ Detected Keywords</h3>
+
+    {% if result.keywords %}
+    <ul class="tag-list">
+        {% for kw in result.keywords %}
+        <li>{{ kw }}</li>
+        {% endfor %}
+    </ul>
+    {% else %}
+    <p>No suspicious keywords detected.</p>
+    {% endif %}
+
+    <h3>🌐 Suspicious URLs</h3>
+
+    {% if result.urls %}
+    <ul class="tag-list url-tag">
+        {% for url in result.urls %}
+        <li>{{ url }}</li>
+        {% endfor %}
+    </ul>
+    {% else %}
+    <p>No suspicious URLs detected.</p>
+    {% endif %}
+
+    <br>
+
+    <a href="/" class="btn">
+        Analyze Another Email
+    </a>
+
+</div>
+
+</body>
+
+</html>
