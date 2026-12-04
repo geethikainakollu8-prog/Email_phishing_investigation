@@ -1,6 +1,6 @@
-from modules.keyword_checker import check_keywords
-from modules.url_checker import check_urls
-from modules.risk_calculator import calculate_risk
+from keyword_checker import check_keywords
+from url_checker import check_urls
+from risk_calculator import calculate_risk
 from parser import parse_email
 
 

@@ -1,7 +1,7 @@
 from flask import Flask, render_template, request
 import os
 
-from modules.analyzer import analyze_email
+from analyzer import analyze_email
 
 app = Flask(__name__)
 
